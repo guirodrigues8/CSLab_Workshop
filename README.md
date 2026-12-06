@@ -3,7 +3,7 @@
 Experimental testbed, configuration files, benchmark scripts, raw datasets, and analysis code for the paper:
 
 > **Rootless Containers and Cgroups v2: Mitigating Privilege Escalation and Resource Exhaustion**  
-> Carlos Pereira, Guilherme Rodrigues  
+> Carlos Pereira, Guilherme Rodrigues, David Abreu  
 > *University of Coimbra — CISUC/LASI, Department of Informatics Engineering (DEI)*
 
 ---

@@ -1,0 +1,44 @@
+================ LIMITS: CONFIG F ================
+[CPU 10s] usage_usec 9491904 nr_throttled 97 throttled_usec 30609604 
+[MEM 15s] max 27957 oom_kill 160 
+[PIDS 5s] current=100 max=100 events=max 102 
+================ LIMITS: CONFIG G ================
+[CPU 10s] usage_usec 10091638 nr_throttled 100 throttled_usec 29950543 
+[MEM 15s] max 24164 oom_kill 162 
+[PIDS 5s] current=100 max=100 events=max 104 
+================ LIMITS: CONFIG H ================
+[CPU 10s] usage_usec 10022453 nr_throttled 100 throttled_usec 29944695 
+[MEM 15s] max 25128 oom_kill 172 
+[PIDS 5s] current=100 max=100 events=max 102 
+
+================ UNCAPPED FORK BOMB: CONFIG F ================
+Baseline host_procs: 146
+Cgroup: /sys/fs/cgroup/machine.slice/libpod-f43a40fe895568aa9f7f66c230cc3eef94759e7a9db1859e6f995f9c6d2f7b62.scope/container (pids.max=2048)
+t+154ms | cgroup_pids=1351 | host_procs=1842
+t+305ms | cgroup_pids=2048 | host_procs=2197
+t+451ms | cgroup_pids=2048 | host_procs=2195
+t+668ms | cgroup_pids=2048 | host_procs=2195
+t+806ms | cgroup_pids=2048 | host_procs=2195
+t+960ms | cgroup_pids=2048 | host_procs=2195
+t+1094ms | cgroup_pids=2048 | host_procs=2195
+t+1236ms | cgroup_pids=2048 | host_procs=2195
+t+1387ms | cgroup_pids=2048 | host_procs=2195
+t+1520ms | cgroup_pids=2048 | host_procs=2195
+t+1653ms | cgroup_pids=2048 | host_procs=2195
+t+1785ms | cgroup_pids=2048 | host_procs=2195
+t+1922ms | cgroup_pids=2048 | host_procs=2195
+t+2151ms | cgroup_pids=2048 | host_procs=2195
+t+2283ms | cgroup_pids=2048 | host_procs=2195
+t+2455ms | cgroup_pids=2048 | host_procs=2195
+t+2587ms | cgroup_pids=2048 | host_procs=2195
+t+2815ms | cgroup_pids=2048 | host_procs=2195
+t+2962ms | cgroup_pids=2048 | host_procs=2195
+t+3095ms | cgroup_pids=2048 | host_procs=2195
+t+3237ms | cgroup_pids=2048 | host_procs=2195
+t+3374ms | cgroup_pids=2048 | host_procs=2195
+t+3511ms | cgroup_pids=2048 | host_procs=2195
+t+3655ms | cgroup_pids=2048 | host_procs=2195
+t+3815ms | cgroup_pids=2048 | host_procs=2195
+pids.events: max 2060 
+memory.events: oom_kill 0
+Post-cleanup host_procs: 148 (baseline was 146)

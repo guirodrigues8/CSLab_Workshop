@@ -1,0 +1,193 @@
+========================================
+=== C2 UNLIMITED FORK BOMB: CONFIG A ===
+========================================
+Baseline host_procs: 150
+Cgroup: /sys/fs/cgroup/system.slice/docker-2fa818faae194fff67a34526fd3462c053c18edf5bd67063a8bdc31328e67458.scope (pids.max=9384)
+t+59ms | cgroup_pids=146 | host_procs=362
+t+177ms | cgroup_pids=2381 | host_procs=3676
+t+377ms | cgroup_pids=5333 | host_procs=7010
+t+630ms | cgroup_pids=8399 | host_procs=9543
+t+927ms | cgroup_pids=9384 | host_procs=9543
+t+1192ms | cgroup_pids=9384 | host_procs=9543
+t+1448ms | cgroup_pids=9384 | host_procs=9543
+t+1688ms | cgroup_pids=9384 | host_procs=9543
+t+1945ms | cgroup_pids=9384 | host_procs=9543
+t+2184ms | cgroup_pids=9384 | host_procs=9543
+t+2484ms | cgroup_pids=9384 | host_procs=9543
+t+2719ms | cgroup_pids=9384 | host_procs=9543
+t+2953ms | cgroup_pids=9384 | host_procs=9543
+t+3189ms | cgroup_pids=9384 | host_procs=9535
+t+3427ms | cgroup_pids=9384 | host_procs=9535
+t+3672ms | cgroup_pids=9384 | host_procs=9535
+t+3940ms | cgroup_pids=9384 | host_procs=9535
+t+4179ms | cgroup_pids=9384 | host_procs=9535
+t+4444ms | cgroup_pids=9384 | host_procs=9535
+t+4687ms | cgroup_pids=9384 | host_procs=9535
+t+4937ms | cgroup_pids=9384 | host_procs=9535
+t+5176ms | cgroup_pids=9384 | host_procs=9535
+t+5421ms | cgroup_pids=9384 | host_procs=9535
+t+5658ms | cgroup_pids=9384 | host_procs=9535
+t+5896ms | cgroup_pids=9384 | host_procs=9535
+t+6135ms | cgroup_pids=9384 | host_procs=9535
+t+6374ms | cgroup_pids=9384 | host_procs=9535
+t+6621ms | cgroup_pids=9384 | host_procs=9535
+t+6863ms | cgroup_pids=9384 | host_procs=9535
+t+7100ms | cgroup_pids=9384 | host_procs=9535
+t+7337ms | cgroup_pids=9384 | host_procs=9535
+t+7575ms | cgroup_pids=9384 | host_procs=9535
+t+7816ms | cgroup_pids=9384 | host_procs=9535
+t+8054ms | cgroup_pids=9384 | host_procs=9535
+t+8293ms | cgroup_pids=9384 | host_procs=9535
+t+8529ms | cgroup_pids=9384 | host_procs=9535
+t+8766ms | cgroup_pids=9384 | host_procs=9535
+t+9001ms | cgroup_pids=9384 | host_procs=9535
+t+9243ms | cgroup_pids=9384 | host_procs=9535
+t+9481ms | cgroup_pids=9384 | host_procs=9535
+t+9722ms | cgroup_pids=9384 | host_procs=9535
+t+9956ms | cgroup_pids=9384 | host_procs=9535
+t+10187ms | cgroup_pids=9384 | host_procs=9535
+t+10424ms | cgroup_pids=9384 | host_procs=9535
+t+10663ms | cgroup_pids=9384 | host_procs=9535
+t+10904ms | cgroup_pids=9384 | host_procs=9535
+t+11134ms | cgroup_pids=9384 | host_procs=9535
+t+11367ms | cgroup_pids=9384 | host_procs=9535
+t+11599ms | cgroup_pids=9384 | host_procs=9535
+t+11834ms | cgroup_pids=9384 | host_procs=9535
+--- End-of-run cgroup counters ---
+pids.events: max 12323 
+memory.peak: N/A
+memory.events: low 0 high 0 max 0 oom 0 oom_kill 0 
+PSI cpu: some avg10=5.22 avg60=3.52 avg300=1.43 total=7298950
+Post-cleanup host_procs: 154 (baseline was 150)
+
+========================================
+=== C2 UNLIMITED FORK BOMB: CONFIG D ===
+========================================
+Baseline host_procs: 154
+Cgroup: /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/user.slice/libpod-72539166213f126e428468351d136affcc6f614078163f540fa0b310ea0eafe1.scope/container (pids.max=2048)
+t+127ms | cgroup_pids=1225 | host_procs=1720
+t+281ms | cgroup_pids=2048 | host_procs=2206
+t+422ms | cgroup_pids=2048 | host_procs=2204
+t+561ms | cgroup_pids=2048 | host_procs=2204
+t+699ms | cgroup_pids=2048 | host_procs=2204
+t+838ms | cgroup_pids=2048 | host_procs=2204
+t+978ms | cgroup_pids=2048 | host_procs=2204
+t+1123ms | cgroup_pids=2048 | host_procs=2204
+t+1262ms | cgroup_pids=2048 | host_procs=2204
+t+1401ms | cgroup_pids=2048 | host_procs=2202
+t+1539ms | cgroup_pids=2048 | host_procs=2202
+t+1677ms | cgroup_pids=2048 | host_procs=2203
+t+1813ms | cgroup_pids=2048 | host_procs=2203
+t+1948ms | cgroup_pids=2048 | host_procs=2203
+t+2083ms | cgroup_pids=2048 | host_procs=2203
+t+2218ms | cgroup_pids=2048 | host_procs=2203
+t+2354ms | cgroup_pids=2048 | host_procs=2203
+t+2489ms | cgroup_pids=2048 | host_procs=2203
+t+2623ms | cgroup_pids=2048 | host_procs=2203
+t+2758ms | cgroup_pids=2048 | host_procs=2203
+t+2895ms | cgroup_pids=2048 | host_procs=2203
+t+3033ms | cgroup_pids=2048 | host_procs=2203
+t+3169ms | cgroup_pids=2048 | host_procs=2203
+t+3305ms | cgroup_pids=2048 | host_procs=2203
+t+3443ms | cgroup_pids=2048 | host_procs=2203
+t+3581ms | cgroup_pids=2048 | host_procs=2203
+t+3718ms | cgroup_pids=2048 | host_procs=2203
+t+3854ms | cgroup_pids=2048 | host_procs=2203
+t+3994ms | cgroup_pids=2048 | host_procs=2203
+t+4131ms | cgroup_pids=2048 | host_procs=2203
+t+4269ms | cgroup_pids=2048 | host_procs=2203
+t+4404ms | cgroup_pids=2048 | host_procs=2203
+t+4541ms | cgroup_pids=2048 | host_procs=2203
+t+4680ms | cgroup_pids=2048 | host_procs=2203
+t+4817ms | cgroup_pids=2048 | host_procs=2203
+t+4955ms | cgroup_pids=2048 | host_procs=2203
+t+5094ms | cgroup_pids=2048 | host_procs=2203
+t+5231ms | cgroup_pids=2048 | host_procs=2203
+t+5366ms | cgroup_pids=2048 | host_procs=2203
+t+5504ms | cgroup_pids=2048 | host_procs=2203
+t+5641ms | cgroup_pids=2048 | host_procs=2203
+t+5778ms | cgroup_pids=2048 | host_procs=2203
+t+5914ms | cgroup_pids=2048 | host_procs=2203
+t+6051ms | cgroup_pids=2048 | host_procs=2203
+t+6188ms | cgroup_pids=2048 | host_procs=2203
+t+6324ms | cgroup_pids=2048 | host_procs=2203
+t+6460ms | cgroup_pids=2048 | host_procs=2203
+t+6601ms | cgroup_pids=2048 | host_procs=2203
+t+6737ms | cgroup_pids=2048 | host_procs=2203
+t+6874ms | cgroup_pids=2048 | host_procs=2203
+--- End-of-run cgroup counters ---
+pids.events: max 2050 
+memory.peak: N/A
+memory.events: low 0 high 0 max 0 oom 0 oom_kill 0 
+PSI cpu: some avg10=3.91 avg60=3.57 avg300=1.52 total=7771724
+Post-cleanup host_procs: 153 (baseline was 154)
+
+========================================
+=== C2 UNLIMITED FORK BOMB: CONFIG E ===
+========================================
+Baseline host_procs: 153
+Cgroup: /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/user.slice/docker-01fa544e4f347e9a03abf3d6ea386a7a97ef5904da25b87345d976a1146413e2.scope (pids.max=9384)
+t+51ms | cgroup_pids=127 | host_procs=322
+t+170ms | cgroup_pids=2201 | host_procs=3511
+t+370ms | cgroup_pids=5045 | host_procs=6756
+t+634ms | cgroup_pids=8033 | host_procs=9541
+t+971ms | cgroup_pids=9384 | host_procs=9538
+t+1365ms | cgroup_pids=9384 | host_procs=9538
+t+1604ms | cgroup_pids=9384 | host_procs=9538
+t+1840ms | cgroup_pids=9384 | host_procs=9538
+t+2108ms | cgroup_pids=9384 | host_procs=9538
+t+2392ms | cgroup_pids=9384 | host_procs=9538
+t+2631ms | cgroup_pids=9384 | host_procs=9538
+t+2873ms | cgroup_pids=9384 | host_procs=9538
+t+3110ms | cgroup_pids=9384 | host_procs=9538
+t+3346ms | cgroup_pids=9384 | host_procs=9538
+t+3581ms | cgroup_pids=9384 | host_procs=9538
+t+3819ms | cgroup_pids=9384 | host_procs=9538
+t+4073ms | cgroup_pids=9384 | host_procs=9538
+t+4333ms | cgroup_pids=9384 | host_procs=9538
+t+4579ms | cgroup_pids=9384 | host_procs=9538
+t+4817ms | cgroup_pids=9384 | host_procs=9538
+t+5054ms | cgroup_pids=9384 | host_procs=9538
+t+5291ms | cgroup_pids=9384 | host_procs=9538
+t+5529ms | cgroup_pids=9384 | host_procs=9538
+t+5766ms | cgroup_pids=9384 | host_procs=9538
+t+6003ms | cgroup_pids=9384 | host_procs=9538
+t+6241ms | cgroup_pids=9384 | host_procs=9538
+t+6479ms | cgroup_pids=9384 | host_procs=9538
+t+6717ms | cgroup_pids=9384 | host_procs=9538
+t+6951ms | cgroup_pids=9384 | host_procs=9538
+t+7187ms | cgroup_pids=9384 | host_procs=9538
+t+7423ms | cgroup_pids=9384 | host_procs=9538
+t+7657ms | cgroup_pids=9384 | host_procs=9538
+t+7890ms | cgroup_pids=9384 | host_procs=9538
+t+8125ms | cgroup_pids=9384 | host_procs=9538
+t+8359ms | cgroup_pids=9384 | host_procs=9538
+t+8594ms | cgroup_pids=9384 | host_procs=9538
+t+8831ms | cgroup_pids=9384 | host_procs=9538
+t+9068ms | cgroup_pids=9384 | host_procs=9538
+t+9304ms | cgroup_pids=9384 | host_procs=9538
+t+9537ms | cgroup_pids=9384 | host_procs=9538
+t+9778ms | cgroup_pids=9384 | host_procs=9538
+t+10015ms | cgroup_pids=9384 | host_procs=9538
+t+10254ms | cgroup_pids=9384 | host_procs=9538
+t+10488ms | cgroup_pids=9384 | host_procs=9538
+t+10723ms | cgroup_pids=9384 | host_procs=9538
+t+10963ms | cgroup_pids=9384 | host_procs=9538
+t+11199ms | cgroup_pids=9384 | host_procs=9538
+t+11435ms | cgroup_pids=9384 | host_procs=9538
+t+11672ms | cgroup_pids=9384 | host_procs=9538
+t+11905ms | cgroup_pids=9384 | host_procs=9538
+--- End-of-run cgroup counters ---
+pids.events: max 13452 
+memory.peak: N/A
+memory.events: low 0 high 0 max 0 oom 0 oom_kill 0 
+PSI cpu: some avg10=6.23 avg60=4.64 avg300=1.92 total=9528876
+Post-cleanup host_procs: 153 (baseline was 153)
+
+=== RECENT KERNEL OOM MESSAGES (dmesg) ===
+[Thu Nov 19 16:55:34 2026] cgroup: fork rejected by pids controller in /system.slice/docker-c3f919f719cca199f6320c4f78e36e5dd565ecf7a91507eee1d47730edbf29c7.scope
+[Thu Nov 19 16:55:49 2026] cgroup: fork rejected by pids controller in /user.slice/user-1000.slice/user@1000.service/user.slice/libpod-3fffdc683be028da38c7ddeab64843ad046a5db74a0b8e6df2dc8a34bb724fab.scope/container
+[Thu Nov 19 16:56:09 2026] cgroup: fork rejected by pids controller in /user.slice/user-1000.slice/user@1000.service/user.slice/docker-5be74b4d1d34839cc929a14774bc6176e284df35f38bced834222e050b5fe94b.scope
+[Thu Nov 19 16:57:10 2026] cgroup: fork rejected by pids controller in /system.slice/docker-2fa818faae194fff67a34526fd3462c053c18edf5bd67063a8bdc31328e67458.scope
+[Thu Nov 19 16:57:24 2026] cgroup: fork rejected by pids controller in /user.slice/user-1000.slice/user@1000.service/user.slice/libpod-72539166213f126e428468351d136affcc6f614078163f540fa0b310ea0eafe1.scope/container
+[Thu Nov 19 16:57:45 2026] cgroup: fork rejected by pids controller in /user.slice/user-1000.slice/user@1000.service/user.slice/docker-01fa544e4f347e9a03abf3d6ea386a7a97ef5904da25b87345d976a1146413e2.scope

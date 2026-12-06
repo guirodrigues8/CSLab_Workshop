@@ -1,0 +1,9 @@
+memory pids
+
+=== CONFIG D (PODMAN) --cpus 1 WITHOUT CPU DELEGATION ===
+Error: OCI runtime error: the requested cgroup controller `cpu` is not available
+
+=== CONFIG E (ROOTLESS DOCKER) --cpus 1 WITHOUT CPU DELEGATION ===
+docker: Error response from daemon: NanoCPUs can not be set, as your kernel does not support CPU CFS scheduler or the cgroup is not mounted
+
+Run 'docker run --help' for more information

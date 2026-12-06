@@ -1,0 +1,25 @@
+=== CONFIG A: TEST A1 (CPU) ===
+Cgroup: /sys/fs/cgroup/system.slice/docker-5cab1b026402c65ad65298222cf1b2bde519da642b10c5420bc5e7fa326d02d2.scope
+usage_usec 28231885
+nr_throttled 293
+throttled_usec 91709334
+ 09:59:35 up 1 min,  1 user,  load average: 1.54, 0.56, 0.20
+
+=== CONFIG A: TEST A2 (MEMORY) ===
+memory.current: 679936
+low 0
+high 0
+max 29466
+oom 1247
+oom_kill 244
+ 10:01:47 up 3 min,  1 user,  load average: 1.02, 0.58, 0.24
+
+=== CONFIG A: TEST A3 (FORK BOMB) ===
+pids.current: 100
+pids.max: 100
+max 156
+ 10:03:31 up 5 min,  2 users,  load average: 0.27, 0.46, 0.24
+
+real	0m0.002s
+user	0m0.001s
+sys	0m0.000s

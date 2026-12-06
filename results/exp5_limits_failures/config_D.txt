@@ -1,0 +1,25 @@
+=== CONFIG D: TEST A1 (CPU) ===
+Cgroup: /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/user.slice/libpod-80296c325abadeb9f4113d5823c2b98fc7e26ebb638dc1d3aaaaf7ed29a15db7.scope/container
+usage_usec 27725978
+nr_throttled 295
+throttled_usec 92284505
+ 10:10:17 up 11 min,  3 users,  load average: 1.92, 0.84, 0.42
+
+=== CONFIG D: TEST A2 (MEMORY) ===
+memory.current: 532480
+low 0
+high 0
+max 26955
+oom 1034
+oom_kill 241
+ 10:10:58 up 12 min,  3 users,  load average: 1.21, 0.80, 0.42
+
+=== CONFIG D: TEST A3 (FORK BOMB) ===
+pids.current: 100
+pids.max: 100
+max 102
+ 10:11:14 up 12 min,  3 users,  load average: 0.94, 0.76, 0.42
+
+real	0m0.002s
+user	0m0.002s
+sys	0m0.000s

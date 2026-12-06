@@ -1,0 +1,23 @@
+=== KERNEL & SYSTEMD DEFAULTS ===
+kernel.pid_max = 4194304
+kernel.threads-max = 62564
+DefaultTasksMax=9384
+TasksMax=infinity
+TasksMax=20646
+TasksMax=infinity
+  /sys/fs/cgroup/system.slice/docker-9b3847a7b2f5603337b8b00088c552ea539d02b8b4f0b69bc26f12810ade5d37.scope -> pids.max=9384
+  /sys/fs/cgroup/system.slice -> pids.max=max
+  /sys/fs/cgroup -> pids.max=N/A
+  /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/user.slice/libpod-83b82e9b931ca42db155ff696f168d53420110fe653b2820afb9cf279fc2cfe4.scope/container -> pids.max=2048
+  /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/user.slice/libpod-83b82e9b931ca42db155ff696f168d53420110fe653b2820afb9cf279fc2cfe4.scope -> pids.max=9384
+  /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/user.slice -> pids.max=max
+  /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service -> pids.max=max
+  /sys/fs/cgroup/user.slice/user-1000.slice -> pids.max=20646
+  /sys/fs/cgroup/user.slice -> pids.max=max
+  /sys/fs/cgroup -> pids.max=N/A
+  /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/user.slice/docker-830afa64d3b3d2e866a984189243edc5704fe1dc9ed91524412159ae7d8de14b.scope -> pids.max=9384
+  /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/user.slice -> pids.max=max
+  /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service -> pids.max=max
+  /sys/fs/cgroup/user.slice/user-1000.slice -> pids.max=20646
+  /sys/fs/cgroup/user.slice -> pids.max=max
+  /sys/fs/cgroup -> pids.max=N/A

@@ -1,0 +1,60 @@
+=== CONFIG A ===
+HOST_ROOT_SECRET_DATA
+---META---
+CapEff:	00000000a80425fb
+Seccomp:	2
+AppArmor:docker-default (enforce)
+=== CONFIG B ===
+HOST_ROOT_SECRET_DATA
+---META---
+CapEff:	0000000000000000
+Seccomp:	2
+AppArmor:docker-default (enforce)
+=== CONFIG C ===
+cat: /host_secret/secret.txt: Permission denied
+---META---
+CapEff:	00000000a80425fb
+Seccomp:	2
+AppArmor:docker-default (enforce)
+=== CONFIG D ===
+cat: /host_secret/secret.txt: Permission denied
+---META---
+CapEff:	00000000800405fb
+Seccomp:	2
+AppArmor:unconfined
+=== CONFIG D_hard ===
+cat: /host_secret/secret.txt: Permission denied
+---META---
+CapEff:	0000000000000000
+Seccomp:	2
+AppArmor:unconfined
+=== CONFIG E ===
+cat: /host_secret/secret.txt: Permission denied
+---META---
+CapEff:	00000000a80425fb
+Seccomp:	2
+AppArmor:unconfined
+=== CONFIG E_hard ===
+cat: /host_secret/secret.txt: Permission denied
+---META---
+CapEff:	0000000000000000
+Seccomp:	2
+AppArmor:unconfined
+=== CONFIG F ===
+HOST_ROOT_SECRET_DATA
+---META---
+CapEff:	00000000800405fb
+Seccomp:	2
+AppArmor:containers-default-0.44.4 (enforce)
+=== CONFIG G ===
+HOST_ROOT_SECRET_DATA
+---META---
+CapEff:	0000000000000000
+Seccomp:	2
+AppArmor:containers-default-0.44.4 (enforce)
+=== CONFIG H ===
+cat: /host_secret/secret.txt: Permission denied
+---META---
+CapEff:	00000000800405fb
+Seccomp:	2
+AppArmor:containers-default-0.44.4 (enforce)
